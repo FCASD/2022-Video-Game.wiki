@@ -2,7 +2,7 @@
 A game about a spy
 
 ### Table of Contents
-* Story
+* [Story](https://github.com/wfrice/TSA-Game/wiki/Story)
 * Keybindings
 * Settings
 * Behind the Scenes
