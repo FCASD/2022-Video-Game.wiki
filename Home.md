@@ -3,6 +3,6 @@ A game about a spy
 
 ### Table of Contents
 * [Story](https://github.com/wfrice/TSA-Game/wiki/Story)
-* Keybindings
-* Settings
-* Behind the Scenes
+* [Keybindings](https://github.com/wfrice/TSA-Game/wiki/Keybindings)
+* [Settings](https://github.com/wfrice/TSA-Game/wiki/Settings)
+* [Behind the Scenes](https://github.com/wfrice/TSA-Game/wiki/BTS)
