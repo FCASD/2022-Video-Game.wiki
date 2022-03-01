@@ -1,8 +1,2 @@
-# [Insert Name Here]
-A game about a spy
-
-### Table of Contents
-* [Story]
-* [Key Bindings]
-* [Settings]
-* [Behind the Scenes]
+# _Double Agents_
+A storyline game about two defected spies on opposite sides of the Cold War.
