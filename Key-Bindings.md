@@ -5,6 +5,7 @@
 |A, Right Arrow, J|Move Right|
 |S, Down Arrow, K |Move Down |
 |D, Left Arrow, L |Move Left |
+|Space, Enter     |Interact  |
 
 ## Menu / UI
 | Key | Command |
